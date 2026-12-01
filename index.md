@@ -1,15 +1,15 @@
 ---
-title: YOUR NAME
+title: KAAN ÜZÜMCÜ
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm KAAN ÜZÜMCÜ👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub](https://github.com/Kaan310505) · [LinkedIn](https://www.linkedin.com/in/kaan-üzümcü-9624ab44a) · kaanuzumcu05@gmail.com
 
 ---
 
@@ -52,4 +52,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*Write 2–3 sentences: which lab did you like most, what was hard, and what did you learn?*
+My favorite lab is "lab02". Because it is more enjoyable than the others and more available for me.
